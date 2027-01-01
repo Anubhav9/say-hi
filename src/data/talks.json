@@ -1,4 +1,16 @@
 [
+    {
+    "conference": "PyCon Taiwan 2026",
+    "location": "Taipei City, Taiwan",
+    "date": "Oct 2026",
+    "title": "Pods, Probes, and Play: Gamifying Kubernetes with Python",
+    "url": "https://tw.pycon.org/2026/en-us/conference/talk/385",
+    "image": "/images/talks/pycon-tw.png",
+    "slides": "",
+    "video": "https://www.youtube.com/watch?v=lq2ulJTs0Uk",
+    "videoLabel": "Watch on YouTube",
+    "featured": true
+  },
   {
     "conference": "PyCon Japan 2026",
     "location": "Hiroshima, Japan",
@@ -7,7 +19,8 @@
     "url": "https://2026.pycon.jp/en/talks/77EUFE",
     "image": "/images/talks/pycon-jp-2026.jpg",
     "slides": "",
-    "video": "",
+    "video": "https://www.youtube.com/watch?v=D1a-oC4tCsY",
+    "videoLabel": "Watch on YouTube",
     "featured": true
   },
   {
